@@ -1029,6 +1029,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0355-design-twitter](https://github.com/umergulkaleem/LeetCode/tree/master/0355-design-twitter) |
 | [0445-add-two-numbers-ii](https://github.com/umergulkaleem/LeetCode/tree/master/0445-add-two-numbers-ii) |
 | [0707-design-linked-list](https://github.com/umergulkaleem/LeetCode/tree/master/0707-design-linked-list) |
+| [0725-split-linked-list-in-parts](https://github.com/umergulkaleem/LeetCode/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/umergulkaleem/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [1472-design-browser-history](https://github.com/umergulkaleem/LeetCode/tree/master/1472-design-browser-history) |
 | [1669-merge-in-between-linked-lists](https://github.com/umergulkaleem/LeetCode/tree/master/1669-merge-in-between-linked-lists) |
